@@ -1,0 +1,33 @@
+[
+  {
+    "Author": "spvvd",
+    "Name": "EasyBIS",
+    "InternalName": "EasyBIS",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Imports gear sheets exported from xivgear.app (JSON) and compares them with your equipped gear, armoury chest, bags, saddlebag and retainers. Lists missing gear, melds and food, and accepts items that have the same stats once item level sync applies.",
+    "Punchline": "Load xivgear sheets and see what you still need.",
+    "Tags": [
+      "gear",
+      "bis",
+      "xivgear",
+      "materia"
+    ],
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "Changelog": "**Full Changelog**: https://github.com/Spvvd/EasyBIS/commits/v0.1.0.0",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "RepoUrl": "https://github.com/Spvvd/EasyBIS",
+    "ImageUrls": [],
+    "DownloadCount": 0,
+    "LastUpdate": 1798673304,
+    "DownloadLinkInstall": "https://github.com/Spvvd/EasyBIS/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Spvvd/EasyBIS/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Spvvd/EasyBIS/releases/download/v0.1.0.0/latest.zip"
+  }
+]
