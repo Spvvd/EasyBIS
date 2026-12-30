@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <!-- Manifest fields, picked up by DalamudPackager through the SDK -->
+    <Author>spvvd</Author>
+    <Name>EasyBIS</Name>
+    <Punchline>Load xivgear sheets and see what you still need.</Punchline>
+    <Description>Imports gear sheets exported from xivgear.app (JSON) and compares them with your equipped gear, armoury chest, bags, saddlebag and retainers. Lists missing gear, melds and food, and accepts items that have the same stats once item level sync applies.</Description>
+    <Tags>gear;bis;xivgear;materia</Tags>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+</Project>

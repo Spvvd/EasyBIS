@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EasyBIS/EasyBIS.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="EasyBIS.Tests/EasyBIS.Tests.csproj" />
+</Solution>
